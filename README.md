@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm NinjaHartman ☕
 
-<!--
-**NinjaHartman/NinjaHartman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer. Code and coffee.
 
-Here are some ideas to get you started:
+> Good evening! Computer engineering student · kernel hacking · Julia 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Daily drivers
+
+- JavaScript & Node.js
+- Swift & iOS
+- Kotlin
+- Go
+- Bash
+- Python & Flask
+- Haskell
+
+### Quick intro
+
+- 🔭 Currently building a home lab setup
+- 🎯 Interested in distributed systems and performance
+- 🗣️ Speaks English
+
+### These days
+
+- 🧪 Exploring open source
+- 🔨 Building a browser extension
